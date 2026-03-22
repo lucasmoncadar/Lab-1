@@ -62,11 +62,12 @@ retorne la suma de sus elementos.
 int sumaLista(List *L) {
    int suma = 0;
    int *primero = first(L);
+   
    while(primero != NULL){
       suma += *primero;
-      primro 
+      primero = next(L);
    }
-   return 0;
+   return suma;
 }
 
 /*
