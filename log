@@ -95,3 +95,15 @@ exercises.c:99:18: error: implicit declaration of function ‘createStack’; di
       |                  create_stack
 exercises.c:99:18: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
 2bd5e25
+Sun Mar 22 11:15:41 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:99:18: error: implicit declaration of function ‘create_Stack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+   99 |    Stack* Paux = create_Stack();
+      |                  ^~~~~~~~~~~~
+      |                  create_stack
+exercises.c:99:18: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+65905fc
