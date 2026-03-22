@@ -65,3 +65,21 @@ Sun Mar 22 10:54:21 PM UTC 2026:
  tests:  2|3
 total_score: 20/70
 0519ab3
+Sun Mar 22 11:14:20 PM UTC 2026: 
+ exercises.c | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:83:18: error: implicit declaration of function ‘fist’; did you mean ‘first’? [-Wimplicit-function-declaration]
+   83 |    int *actual = fist(L);
+      |                  ^~~~
+      |                  first
+exercises.c:83:18: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c: In function ‘copia_pila’:
+exercises.c:99:18: error: implicit declaration of function ‘createstack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+   99 |    Stack* Paux = createstack();
+      |                  ^~~~~~~~~~~
+      |                  create_stack
+exercises.c:99:18: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+ab452fd
