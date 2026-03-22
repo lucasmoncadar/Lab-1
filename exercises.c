@@ -64,7 +64,7 @@ int sumaLista(List *L) {
    int *primero = first(L);
    while(primero != NULL){
       suma += *primero;
-      primro
+      primro 
    }
    return 0;
 }

@@ -37,3 +37,19 @@ exercises.c:67:13: error: expected ‘;’ before ‘}’ token
    68 |    }
       |    ~         
 10532ff
+Sun Mar 22 10:51:56 PM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘sumaLista’:
+exercises.c:67:7: error: ‘primro’ undeclared (first use in this function); did you mean ‘primero’?
+   67 |       primro
+      |       ^~~~~~
+      |       primero
+exercises.c:67:7: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:67:13: error: expected ‘;’ before ‘}’ token
+   67 |       primro
+      |             ^
+      |             ;
+   68 |    }
+      |    ~         
+f8c867e
